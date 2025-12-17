@@ -1,6 +1,7 @@
 # communication_system
 
-A new Flutter project.
+A Flutter project i made in ITC academic class which takes data for encryption and decryption with error rate
+
 
 ## Getting Started
 
